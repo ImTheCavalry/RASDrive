@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="220" fill="#EC1640"/>
+  <circle cx="820" cy="180" r="120" fill="#FF4164" opacity="0.55"/>
+  <path d="M128 760h768" stroke="#A90D2D" stroke-width="18" opacity="0.7"/>
+  <text x="512" y="510" text-anchor="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="210" font-weight="800" letter-spacing="18">RAS</text>
+  <text x="512" y="675" text-anchor="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="700" letter-spacing="24">DRIVE</text>
+</svg>

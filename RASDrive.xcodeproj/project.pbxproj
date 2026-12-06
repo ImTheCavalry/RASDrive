@@ -1,0 +1,385 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* RASDriveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000001 /* RASDriveApp.swift */; };
+		A10000010000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000002 /* Models.swift */; };
+		A10000010000000000000004 /* Config.local.json in Resources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000004 /* Config.local.json */; };
+		A10000010000000000000005 /* RASDriveWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000005 /* RASDriveWidget.swift */; };
+		A10000010000000000000006 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000006 /* Models.swift */; };
+		A10000010000000000000008 /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000008 /* CarPlaySceneDelegate.swift */; };
+		A10000010000000000000009 /* CarPlay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000110000000000000009 /* CarPlay.framework */; };
+		A10000010000000000000010 /* Config.local.json in Resources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000010 /* Config.local.json */; };
+		A10000010000000000000011 /* RASDriveWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A10000100000000000000002 /* RASDriveWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10000010000000000000012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000011 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000710000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000500000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000400000000000000002;
+			remoteInfo = RASDriveWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A10000200000000000000007 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000010000000000000011 /* RASDriveWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A10000100000000000000001 /* RASDrive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RASDrive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000100000000000000002 /* RASDriveWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RASDriveWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000110000000000000001 /* RASDriveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RASDriveApp.swift; sourceTree = "<group>"; };
+		A10000110000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A10000110000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000110000000000000004 /* Config.local.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Config.local.json; sourceTree = "<group>"; };
+		A10000110000000000000005 /* RASDriveWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RASDriveWidget.swift; sourceTree = "<group>"; };
+		A10000110000000000000006 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = ../RASDriveApp/Models.swift; sourceTree = "<group>"; };
+		A10000110000000000000007 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		A10000110000000000000008 /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlaySceneDelegate.swift; sourceTree = "<group>"; };
+		A10000110000000000000009 /* CarPlay.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CarPlay.framework; path = System/Library/Frameworks/CarPlay.framework; sourceTree = SDKROOT; };
+		A10000110000000000000010 /* Config.local.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Config.local.json; sourceTree = "<group>"; };
+		A10000110000000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D8A3046830C55ED000501192 /* RASDrive.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RASDrive.entitlements; sourceTree = "<group>"; };
+		D8A3046930C55ED700501192 /* RASDriveWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RASDriveWidget.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000200000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000009 /* CarPlay.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000200000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000300000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D8A3046830C55ED000501192 /* RASDrive.entitlements */,
+				A10000300000000000000002 /* RASDriveApp */,
+				A10000300000000000000003 /* RASDriveWidget */,
+				A10000300000000000000004 /* Products */,
+				A10000300000000000000005 /* Frameworks */,
+				A10000300000000000000006 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000300000000000000002 /* RASDriveApp */ = {
+			isa = PBXGroup;
+			children = (
+				A10000110000000000000001 /* RASDriveApp.swift */,
+				A10000110000000000000002 /* Models.swift */,
+				A10000110000000000000003 /* Info.plist */,
+				A10000110000000000000004 /* Config.local.json */,
+				A10000110000000000000008 /* CarPlaySceneDelegate.swift */,
+				A10000110000000000000011 /* Assets.xcassets */,
+			);
+			path = RASDriveApp;
+			sourceTree = "<group>";
+		};
+		A10000300000000000000003 /* RASDriveWidget */ = {
+			isa = PBXGroup;
+			children = (
+				D8A3046930C55ED700501192 /* RASDriveWidget.entitlements */,
+				A10000110000000000000005 /* RASDriveWidget.swift */,
+				A10000110000000000000006 /* Models.swift */,
+				A10000110000000000000010 /* Config.local.json */,
+			);
+			path = RASDriveWidget;
+			sourceTree = "<group>";
+		};
+		A10000300000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000100000000000000001 /* RASDrive.app */,
+				A10000100000000000000002 /* RASDriveWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000300000000000000005 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A10000110000000000000007 /* WidgetKit.framework */,
+				A10000110000000000000009 /* CarPlay.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A10000300000000000000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000400000000000000001 /* RASDrive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000600000000000000001 /* Build configuration list for PBXNativeTarget "RASDrive" */;
+			buildPhases = (
+				A10000200000000000000003 /* Resources */,
+				A10000200000000000000001 /* Frameworks */,
+				A10000200000000000000005 /* Sources */,
+				A10000200000000000000007 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10000700000000000000001 /* PBXTargetDependency */,
+			);
+			name = RASDrive;
+			productName = RASDrive;
+			productReference = A10000100000000000000001 /* RASDrive.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000400000000000000002 /* RASDriveWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000600000000000000002 /* Build configuration list for PBXNativeTarget "RASDriveWidget" */;
+			buildPhases = (
+				A10000200000000000000006 /* Sources */,
+				A10000200000000000000002 /* Frameworks */,
+				A10000200000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RASDriveWidget;
+			productName = RASDriveWidget;
+			productReference = A10000100000000000000002 /* RASDriveWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000500000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A10000400000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					A10000400000000000000002 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000600000000000000003 /* Build configuration list for PBXProject "RASDrive" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				fr,
+				Base,
+			);
+			mainGroup = A10000300000000000000001;
+			productRefGroup = A10000300000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000400000000000000001 /* RASDrive */,
+				A10000400000000000000002 /* RASDriveWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000200000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000004 /* Config.local.json in Resources */,
+				A10000010000000000000012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000200000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000010 /* Config.local.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000200000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* RASDriveApp.swift in Sources */,
+				A10000010000000000000002 /* Models.swift in Sources */,
+				A10000010000000000000008 /* CarPlaySceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000200000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000005 /* RASDriveWidget.swift in Sources */,
+				A10000010000000000000006 /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10000700000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000400000000000000002 /* RASDriveWidget */;
+			targetProxy = A10000710000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A10000800000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RASDrive.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K9E3M6ZU64;
+				INFOPLIST_FILE = RASDriveApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rasinsider.rasdrive;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000800000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RASDrive.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K9E3M6ZU64;
+				INFOPLIST_FILE = RASDriveApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rasinsider.rasdrive;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A10000800000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RASDriveWidget/RASDriveWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K9E3M6ZU64;
+				INFOPLIST_FILE = RASDriveWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rasinsider.rasdrive.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000800000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RASDriveWidget/RASDriveWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = K9E3M6ZU64;
+				INFOPLIST_FILE = RASDriveWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rasinsider.rasdrive.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A10000800000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		A10000800000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000600000000000000001 /* Build configuration list for PBXNativeTarget "RASDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000800000000000000001 /* Debug */,
+				A10000800000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000600000000000000002 /* Build configuration list for PBXNativeTarget "RASDriveWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000800000000000000003 /* Debug */,
+				A10000800000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000600000000000000003 /* Build configuration list for PBXProject "RASDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000800000000000000005 /* Debug */,
+				A10000800000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000500000000000000001 /* Project object */;
+}
